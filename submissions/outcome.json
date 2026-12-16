@@ -117,7 +117,7 @@
     {
       "module_id": "m1-big-o-hashing",
       "title": "Big-O, arrays and hashing",
-      "best_percent": null,
+      "best_percent": 14,
       "needed_percent": 60,
       "passed": false
     },
