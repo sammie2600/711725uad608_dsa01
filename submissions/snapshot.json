@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-17T10:22:24Z",
+  "generated_at": "2026-12-17T10:24:30Z",
   "installation_id": "90706695-9f62-457c-9b56-bd56180aaf01",
   "integrity_flags": [],
-  "log_head_hash": "fb8e9e22a057adaa45bd7df134d36febaf59934e23b300d6910588de6ff1db6a",
-  "log_head_seq": 83,
-  "previous_commit": "67d97eb75d56f0bb5d2c99706798d7cb41e4b96b",
-  "previous_snapshot_hash": "ad63395d4c9e0da2925e97f9fdb94b956d2e242f50513e6c971c6db2b3b58930",
+  "log_head_hash": "79de366ad0f259b81f5977838dadcfbc9a7b172fa0c1c92bf90a01985a082923",
+  "log_head_seq": 84,
+  "previous_commit": "3bc9cd39bb667511112b86af9db92f83b8a02d60",
+  "previous_snapshot_hash": "c4d153661df4ce72f3f6928f32b45995f557570c5cf61820047d60a1ceaff7a0",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "4ba478bb-b8e6-4bfe-8b88-fca7f37f2ecc",
+  "snapshot_id": "188b237b-7e87-4fdc-804f-f3207babd4cc",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -544,9 +544,12 @@
           },
           {
             "activity_id": "m5-order-bfs",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-power-of-two",
@@ -591,7 +594,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 16,
         "best_assessment": null,
         "module_id": "m5-recursion-trees-grids"
@@ -707,7 +710,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 355
+    "xp_total": 361
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
